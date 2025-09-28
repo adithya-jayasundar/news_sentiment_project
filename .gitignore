@@ -1,0 +1,7 @@
+# Ignore API keys and sensitive files
+*.key
+*.env
+predictions.csv
+__pycache__/
+*.pyc
+.DS_Store
